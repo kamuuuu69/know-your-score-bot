@@ -5,7 +5,7 @@ This telegram bot is used to predict user's test score based on:
 * Age
 * Course
 * Sleeping hours
-* * Sleep quality
+* Sleep quality
 * Class attendency
 * Study method
 * Study hours
